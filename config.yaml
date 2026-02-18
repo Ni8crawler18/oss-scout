@@ -1,0 +1,63 @@
+# OSS Contribution Pipeline — ZKP + Rust ML
+# Repo configuration for issue discovery
+
+repos:
+  # Arkworks ecosystem (ZKP primitives)
+  - org: arkworks-rs
+    name: algebra
+  - org: arkworks-rs
+    name: snark
+  - org: arkworks-rs
+    name: groth16
+  - org: arkworks-rs
+    name: curves
+  - org: arkworks-rs
+    name: poly-commit
+  - org: arkworks-rs
+    name: r1cs-std
+
+  # SP1 — RISC-V zkVM
+  - org: succinctlabs
+    name: sp1
+
+  # EZKL — ZK inference
+  - org: zkonduit
+    name: ezkl
+
+  # Candle — Rust ML framework
+  - org: huggingface
+    name: candle
+
+  # Burn — Rust deep learning
+  - org: tracel-ai
+    name: burn
+
+labels:
+  - good first issue
+  - help wanted
+  - bug
+  - enhancement
+  - documentation
+  - good-first-issue
+  - help-wanted
+
+keywords:
+  - rust
+  - memory
+  - proof
+  - circuit
+  - inference
+  - quantization
+  - backend
+  - wasm
+  - gpu
+  - optimization
+  - tensor
+  - prover
+  - verifier
+
+# Only show issues created/updated within this many days
+max_issue_age_days: 60
+
+# How many days back to look for recently updated issues (even without labels)
+recent_window_days: 14

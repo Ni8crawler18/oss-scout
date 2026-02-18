@@ -1,0 +1,6 @@
+repos/
+digest/
+tracker.json
+__pycache__/
+*.pyc
+.env
